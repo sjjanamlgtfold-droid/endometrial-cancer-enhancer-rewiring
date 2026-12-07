@@ -1,0 +1,25 @@
+# Downloaded source files (obtain directly from GEO using the downloader)
+data/raw_bed/*.bed.gz
+data/metadata/GSE253900_family.soft.gz
+
+# Intermediate/generated files
+*.bam
+*.bai
+*.bw
+*.bigWig
+*.mcool
+*.hic
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.sam
+*.bed
+*.narrowPeak
+*.broadPeak
+*.RData
+*.rds
+.Rhistory
+.Rproj.user/
+__pycache__/
+*.py[cod]
+.DS_Store
